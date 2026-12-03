@@ -20,8 +20,30 @@ body {
   overflow-x: hidden;
 }
 
+.surface-glass {
+  background: rgba(19, 14, 30, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(18px);
+}
+
+.surface-gratitude {
+  background: var(--gradient-gratitude);
+  color: #1a1025;
+}
+
+.bg-grid-editorial {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .parallax-motion-layer {
+    transform: none !important;
   }
 }
