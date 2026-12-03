@@ -22,11 +22,11 @@
     - [x] Write failing integration tests for donor listing, registration, availability toggles, and recording donor-to-request matches
     - [x] Implement route handlers with transactional match creation
     - [x] Verify all tests pass
-- [~] Task: Implement hybrid help chatbot engine and `/api/chat` endpoint (TDD)
-    - [~] Write failing tests for compatibility Q&A, eligibility rules, route-aware navigation suggestions, live urgent-request lookup, and optional LLM fallback handling
-    - [ ] Implement deterministic domain engine, optional `OPENAI_API_KEY` / `GEMINI_API_KEY` adapter, and `/api/chat` handler
-    - [ ] Verify all tests pass with >80% coverage
-- [ ] Task: Phase Verification & Checkpoint (Refer to workflow.md)
+- [x] Task: Implement hybrid help chatbot engine and `/api/chat` endpoint (TDD) [bb9b555]
+    - [x] Write failing tests for compatibility Q&A, eligibility rules, route-aware navigation suggestions, live urgent-request lookup, and optional LLM fallback handling
+    - [x] Implement deterministic domain engine, optional `OPENAI_API_KEY` / `GEMINI_API_KEY` adapter, and `/api/chat` handler
+    - [x] Verify all tests pass with >80% coverage
+- [~] Task: Phase Verification & Checkpoint (Refer to workflow.md)
 
 ## Phase 3: Bespoke Design System, Parallax Engine & Global Chatbot UI
 - [ ] Task: Configure editorial typography, five-gradient CSS token system, and shared multi-page shell (TDD)
