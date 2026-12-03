@@ -44,12 +44,12 @@
 - [x] Task: Phase Verification & Checkpoint (Refer to workflow.md)
 
 ## Phase 4: Multi-Page User Journeys (All 6 Pages)
-- [~] Task: Build Home page (`/`) with Crimson Pulse parallax hero, live impact metrics, urgent ticker, and Warm Gratitude stories (TDD)
-    - [~] Write failing tests for live stats rendering, urgent ticker links, and dual donor/recipient CTAs
-    - [ ] Implement bespoke Home page with layered parallax contours and `#200122 → #6f0000` / `#ffafbd → #ffc3a0` bands
-    - [ ] Verify tests pass
-- [ ] Task: Build Find Blood directory (`/find-blood`) with multi-criteria filters, consent-gated contact reveal, and match/fulfill workflows (TDD)
-    - [ ] Write failing tests for filtering, consent-gated contact reveal, responding as donor, and marking requests fulfilled
+- [x] Task: Build Home page (`/`) with Crimson Pulse parallax hero, live impact metrics, urgent ticker, and Warm Gratitude stories (TDD) [f4e19c6]
+    - [x] Write failing tests for live stats rendering, urgent ticker links, and dual donor/recipient CTAs
+    - [x] Implement bespoke Home page with layered parallax contours and `#200122 → #6f0000` / `#ffafbd → #ffc3a0` bands
+    - [x] Verify tests pass
+- [~] Task: Build Find Blood directory (`/find-blood`) with multi-criteria filters, consent-gated contact reveal, and match/fulfill workflows (TDD)
+    - [~] Write failing tests for filtering, consent-gated contact reveal, responding as donor, and marking requests fulfilled
     - [ ] Implement `/find-blood` with Trust Bridge (`#4568dc → #b06ab3`) parallax header and tabbed Requests/Donors views
     - [ ] Verify tests pass
 - [ ] Task: Build Become a Donor (`/become-donor`) and Post Urgent Request (`/post-request`) pages (TDD)
