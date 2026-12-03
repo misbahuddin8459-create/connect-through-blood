@@ -1,10 +1,10 @@
 # Implementation Plan — Connect Through Blood (MVP)
 
 ## Phase 1: Project Scaffolding, Database & Core Domain Engine
-- [ ] Task: Initialize Next.js App Router, TypeScript, Tailwind CSS, ESLint, Vitest, and Playwright foundation
-    - [ ] Configure Next.js (App Router, strict TypeScript), Tailwind CSS, and ESLint/Prettier rules aligned with `conductor/code_styleguides/`
-    - [ ] Configure Vitest + React Testing Library (`npm test`) and Playwright test harness
-- [ ] Task: Configure SQLite database schema with Prisma and idempotent seed script
+- [x] Task: Initialize Next.js App Router, TypeScript, Tailwind CSS, ESLint, Vitest, and Playwright foundation [08d8b4e]
+    - [x] Configure Next.js (App Router, strict TypeScript), Tailwind CSS, and ESLint/Prettier rules aligned with `conductor/code_styleguides/`
+    - [x] Configure Vitest + React Testing Library (`npm test`) and Playwright test harness
+- [~] Task: Configure SQLite database schema with Prisma and idempotent seed script
     - [ ] Define `BloodRequest`, `Donor`, and `MatchResponse` models and enums in `prisma/schema.prisma`
     - [ ] Create and run initial database migration and build `prisma/seed.ts` with realistic urgent requests and voluntary donors
 - [ ] Task: Build ABO/Rh blood compatibility and donor eligibility domain module (TDD)
