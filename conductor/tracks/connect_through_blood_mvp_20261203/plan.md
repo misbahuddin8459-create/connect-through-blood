@@ -13,7 +13,7 @@
     - [x] Verify unit tests pass with >80% coverage
 - [x] Task: Phase Verification & Checkpoint (Refer to workflow.md)
 
-## Phase 2: Backend API Routes & Hybrid Help Chatbot Engine
+## Phase 2: Backend API Routes & Hybrid Help Chatbot Engine [checkpoint: bb9b555]
 - [x] Task: Implement Zod validation schemas and `/api/requests` + `/api/requests/[id]` endpoints (TDD) [5ae1785]
     - [x] Write failing integration tests for filtering (`bloodGroup`, `urgency`, `city`, `compatibleFor`), creation validation, and status transitions (`OPEN`, `MATCHED`, `FULFILLED`)
     - [x] Implement Zod schemas and `GET`/`POST`/`PATCH` route handlers
@@ -26,11 +26,11 @@
     - [x] Write failing tests for compatibility Q&A, eligibility rules, route-aware navigation suggestions, live urgent-request lookup, and optional LLM fallback handling
     - [x] Implement deterministic domain engine, optional `OPENAI_API_KEY` / `GEMINI_API_KEY` adapter, and `/api/chat` handler
     - [x] Verify all tests pass with >80% coverage
-- [~] Task: Phase Verification & Checkpoint (Refer to workflow.md)
+- [x] Task: Phase Verification & Checkpoint (Refer to workflow.md)
 
 ## Phase 3: Bespoke Design System, Parallax Engine & Global Chatbot UI
-- [ ] Task: Configure editorial typography, five-gradient CSS token system, and shared multi-page shell (TDD)
-    - [ ] Write failing component tests for header active-route links, mobile menu drawer, and zero-fee charter footer
+- [~] Task: Configure editorial typography, five-gradient CSS token system, and shared multi-page shell (TDD)
+    - [~] Write failing component tests for header active-route links, mobile menu drawer, and zero-fee charter footer
     - [ ] Implement `next/font` typography, five semantic CSS gradient tokens, custom SVG brand mark, responsive navbar, and footer
     - [ ] Verify tests pass
 - [ ] Task: Build GPU-accelerated multi-layer parallax engine (`ParallaxSection`, `ParallaxLayer`) (TDD)
