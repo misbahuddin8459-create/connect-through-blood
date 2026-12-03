@@ -37,11 +37,11 @@
     - [x] Write failing tests verifying depth transform calculations and `prefers-reduced-motion: reduce` disablement
     - [x] Implement `requestAnimationFrame` + IntersectionObserver scroll-linked parallax components
     - [x] Verify tests pass
-- [~] Task: Build persistent Alive-Assist floating help chatbot drawer across all routes (TDD)
-    - [~] Write failing component tests for launcher toggle, `Esc` close, route-specific quick prompts, deep-links, and `/api/chat` message exchange
-    - [ ] Implement accessible floating launcher and slide-over chatbot drawer with `#3494e6 → #ec6ead` accents and medical disclaimer
-    - [ ] Verify tests pass
-- [ ] Task: Phase Verification & Checkpoint (Refer to workflow.md)
+- [x] Task: Build persistent Alive-Assist floating help chatbot drawer across all routes (TDD) [e209bbb]
+    - [x] Write failing component tests for launcher toggle, `Esc` close, route-specific quick prompts, deep-links, and `/api/chat` message exchange
+    - [x] Implement accessible floating launcher and slide-over chatbot drawer with `#3494e6 → #ec6ead` accents and medical disclaimer
+    - [x] Verify tests pass
+- [~] Task: Phase Verification & Checkpoint (Refer to workflow.md)
 
 ## Phase 4: Multi-Page User Journeys (All 6 Pages)
 - [ ] Task: Build Home page (`/`) with Crimson Pulse parallax hero, live impact metrics, urgent ticker, and Warm Gratitude stories (TDD)
