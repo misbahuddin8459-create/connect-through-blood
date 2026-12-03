@@ -29,12 +29,12 @@
 - [x] Task: Phase Verification & Checkpoint (Refer to workflow.md)
 
 ## Phase 3: Bespoke Design System, Parallax Engine & Global Chatbot UI
-- [~] Task: Configure editorial typography, five-gradient CSS token system, and shared multi-page shell (TDD)
-    - [~] Write failing component tests for header active-route links, mobile menu drawer, and zero-fee charter footer
-    - [ ] Implement `next/font` typography, five semantic CSS gradient tokens, custom SVG brand mark, responsive navbar, and footer
-    - [ ] Verify tests pass
-- [ ] Task: Build GPU-accelerated multi-layer parallax engine (`ParallaxSection`, `ParallaxLayer`) (TDD)
-    - [ ] Write failing tests verifying depth transform calculations and `prefers-reduced-motion: reduce` disablement
+- [x] Task: Configure editorial typography, five-gradient CSS token system, and shared multi-page shell (TDD) [bd8d82f]
+    - [x] Write failing component tests for header active-route links, mobile menu drawer, and zero-fee charter footer
+    - [x] Implement `next/font` typography, five semantic CSS gradient tokens, custom SVG brand mark, responsive navbar, and footer
+    - [x] Verify tests pass
+- [~] Task: Build GPU-accelerated multi-layer parallax engine (`ParallaxSection`, `ParallaxLayer`) (TDD)
+    - [~] Write failing tests verifying depth transform calculations and `prefers-reduced-motion: reduce` disablement
     - [ ] Implement `requestAnimationFrame` + IntersectionObserver scroll-linked parallax components
     - [ ] Verify tests pass
 - [ ] Task: Build persistent Alive-Assist floating help chatbot drawer across all routes (TDD)
