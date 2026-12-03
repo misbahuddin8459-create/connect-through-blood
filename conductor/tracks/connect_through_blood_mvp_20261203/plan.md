@@ -56,11 +56,11 @@
     - [x] Write failing tests for interactive eligibility check, donor registration submission, request validation, and live compatible-donor preview
     - [x] Implement both pages with layered parallax sections and real SQLite persistence
     - [x] Verify tests pass
-- [~] Task: Build Compatibility Hub (`/compatibility`) and About & Safety Charter (`/about`) pages (TDD)
-    - [~] Write failing tests for the interactive 8x8 compatibility matrix and safety charter sections
-    - [ ] Implement `/compatibility` (Vital Clarity `#43c6ac → #191654` parallax showcase + interactive matrix + recovery timeline) and `/about` (zero-fee comparison + peer safety checklist)
-    - [ ] Verify tests pass
-- [ ] Task: Phase Verification & Checkpoint (Refer to workflow.md)
+- [x] Task: Build Compatibility Hub (`/compatibility`) and About & Safety Charter (`/about`) pages (TDD) [8fea366]
+    - [x] Write failing tests for the interactive 8x8 compatibility matrix and safety charter sections
+    - [x] Implement `/compatibility` (Vital Clarity `#43c6ac → #191654` parallax showcase + interactive matrix + recovery timeline) and `/about` (zero-fee comparison + peer safety checklist)
+    - [x] Verify tests pass
+- [~] Task: Phase Verification & Checkpoint (Refer to workflow.md)
 
 ## Phase 5: End-to-End Verification, Accessibility & Production Polish
 - [ ] Task: Build and run Playwright E2E test suite across all 6 pages, parallax layers, CRUD flows, and chatbot
