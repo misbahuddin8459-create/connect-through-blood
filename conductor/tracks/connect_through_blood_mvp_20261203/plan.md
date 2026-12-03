@@ -4,11 +4,11 @@
 - [x] Task: Initialize Next.js App Router, TypeScript, Tailwind CSS, ESLint, Vitest, and Playwright foundation [08d8b4e]
     - [x] Configure Next.js (App Router, strict TypeScript), Tailwind CSS, and ESLint/Prettier rules aligned with `conductor/code_styleguides/`
     - [x] Configure Vitest + React Testing Library (`npm test`) and Playwright test harness
-- [~] Task: Configure SQLite database schema with Prisma and idempotent seed script
-    - [ ] Define `BloodRequest`, `Donor`, and `MatchResponse` models and enums in `prisma/schema.prisma`
-    - [ ] Create and run initial database migration and build `prisma/seed.ts` with realistic urgent requests and voluntary donors
-- [ ] Task: Build ABO/Rh blood compatibility and donor eligibility domain module (TDD)
-    - [ ] Write failing unit tests covering all 64 donor-recipient compatibility pairs and 90-day donation cooldown rules
+- [x] Task: Configure SQLite database schema with Prisma and idempotent seed script [8b9a235]
+    - [x] Define `BloodRequest`, `Donor`, and `MatchResponse` models and enums in `prisma/schema.prisma`
+    - [x] Create and run initial database migration and build `prisma/seed.ts` with realistic urgent requests and voluntary donors
+- [~] Task: Build ABO/Rh blood compatibility and donor eligibility domain module (TDD)
+    - [~] Write failing unit tests covering all 64 donor-recipient compatibility pairs and 90-day donation cooldown rules
     - [ ] Implement compatibility lookup, universal donor/recipient helpers, and eligibility calculator in `src/lib/blood.ts`
     - [ ] Verify unit tests pass with >80% coverage
 - [ ] Task: Phase Verification & Checkpoint (Refer to workflow.md)
