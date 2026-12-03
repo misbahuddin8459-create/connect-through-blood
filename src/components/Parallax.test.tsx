@@ -2,6 +2,7 @@ import {fireEvent, render, screen} from '@testing-library/react';
 import {afterEach, describe, expect, it, vi} from 'vitest';
 import {
   computeParallaxOffset,
+  ParallaxAmbientOrbs,
   ParallaxLayer,
   ParallaxSection,
 } from '@/components/Parallax';
@@ -77,5 +78,16 @@ describe('GPU parallax engine', () => {
     const layer = screen.getByTestId('layer-reduced');
     fireEvent.scroll(window);
     expect(layer.style.transform).toBe('translate3d(0px, 0px, 0px)');
+  });
+
+  it('renders ParallaxSection themes and ParallaxAmbientOrbs variants cleanly', () => {
+    const {container} = render(
+      <ParallaxSection theme="vital">
+        <ParallaxAmbientOrbs variant="vital" />
+        <p>Themed Parallax Content</p>
+      </ParallaxSection>,
+    );
+    expect(container.querySelector('section')).toHaveClass('bg-gradient-vital');
+    expect(screen.getByText('Themed Parallax Content')).toBeInTheDocument();
   });
 });

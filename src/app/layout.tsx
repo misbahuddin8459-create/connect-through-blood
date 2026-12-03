@@ -1,6 +1,9 @@
 import type {Metadata} from 'next';
 import {Plus_Jakarta_Sans, Syne} from 'next/font/google';
 import type {ReactNode} from 'react';
+import {HelpChatbot} from '@/components/HelpChatbot';
+import {SiteFooter} from '@/components/SiteFooter';
+import {SiteHeader} from '@/components/SiteHeader';
 import './globals.css';
 
 const displayFont = Syne({
@@ -24,7 +27,12 @@ export const metadata: Metadata = {
 export default function RootLayout({children}: {children: ReactNode}) {
   return (
     <html lang="en" className={`${displayFont.variable} ${sansFont.variable}`}>
-      <body className="font-sans antialiased">{children}</body>
+      <body className="flex min-h-screen flex-col font-sans antialiased">
+        <SiteHeader />
+        <div className="flex-1">{children}</div>
+        <SiteFooter />
+        <HelpChatbot />
+      </body>
     </html>
   );
 }
