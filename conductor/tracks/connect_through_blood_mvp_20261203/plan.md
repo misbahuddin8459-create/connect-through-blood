@@ -48,12 +48,12 @@
     - [x] Write failing tests for live stats rendering, urgent ticker links, and dual donor/recipient CTAs
     - [x] Implement bespoke Home page with layered parallax contours and `#200122 → #6f0000` / `#ffafbd → #ffc3a0` bands
     - [x] Verify tests pass
-- [~] Task: Build Find Blood directory (`/find-blood`) with multi-criteria filters, consent-gated contact reveal, and match/fulfill workflows (TDD)
-    - [~] Write failing tests for filtering, consent-gated contact reveal, responding as donor, and marking requests fulfilled
-    - [ ] Implement `/find-blood` with Trust Bridge (`#4568dc → #b06ab3`) parallax header and tabbed Requests/Donors views
-    - [ ] Verify tests pass
-- [ ] Task: Build Become a Donor (`/become-donor`) and Post Urgent Request (`/post-request`) pages (TDD)
-    - [ ] Write failing tests for interactive eligibility check, donor registration submission, request validation, and live compatible-donor preview
+- [x] Task: Build Find Blood directory (`/find-blood`) with multi-criteria filters, consent-gated contact reveal, and match/fulfill workflows (TDD) [1e26908]
+    - [x] Write failing tests for filtering, consent-gated contact reveal, responding as donor, and marking requests fulfilled
+    - [x] Implement `/find-blood` with Trust Bridge (`#4568dc → #b06ab3`) parallax header and tabbed Requests/Donors views
+    - [x] Verify tests pass
+- [~] Task: Build Become a Donor (`/become-donor`) and Post Urgent Request (`/post-request`) pages (TDD)
+    - [~] Write failing tests for interactive eligibility check, donor registration submission, request validation, and live compatible-donor preview
     - [ ] Implement both pages with layered parallax sections and real SQLite persistence
     - [ ] Verify tests pass
 - [ ] Task: Build Compatibility Hub (`/compatibility`) and About & Safety Charter (`/about`) pages (TDD)
