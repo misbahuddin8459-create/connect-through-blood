@@ -28,7 +28,7 @@
     - [x] Verify all tests pass with >80% coverage
 - [x] Task: Phase Verification & Checkpoint (Refer to workflow.md)
 
-## Phase 3: Bespoke Design System, Parallax Engine & Global Chatbot UI
+## Phase 3: Bespoke Design System, Parallax Engine & Global Chatbot UI [checkpoint: e209bbb]
 - [x] Task: Configure editorial typography, five-gradient CSS token system, and shared multi-page shell (TDD) [bd8d82f]
     - [x] Write failing component tests for header active-route links, mobile menu drawer, and zero-fee charter footer
     - [x] Implement `next/font` typography, five semantic CSS gradient tokens, custom SVG brand mark, responsive navbar, and footer
@@ -41,11 +41,11 @@
     - [x] Write failing component tests for launcher toggle, `Esc` close, route-specific quick prompts, deep-links, and `/api/chat` message exchange
     - [x] Implement accessible floating launcher and slide-over chatbot drawer with `#3494e6 → #ec6ead` accents and medical disclaimer
     - [x] Verify tests pass
-- [~] Task: Phase Verification & Checkpoint (Refer to workflow.md)
+- [x] Task: Phase Verification & Checkpoint (Refer to workflow.md)
 
 ## Phase 4: Multi-Page User Journeys (All 6 Pages)
-- [ ] Task: Build Home page (`/`) with Crimson Pulse parallax hero, live impact metrics, urgent ticker, and Warm Gratitude stories (TDD)
-    - [ ] Write failing tests for live stats rendering, urgent ticker links, and dual donor/recipient CTAs
+- [~] Task: Build Home page (`/`) with Crimson Pulse parallax hero, live impact metrics, urgent ticker, and Warm Gratitude stories (TDD)
+    - [~] Write failing tests for live stats rendering, urgent ticker links, and dual donor/recipient CTAs
     - [ ] Implement bespoke Home page with layered parallax contours and `#200122 → #6f0000` / `#ffafbd → #ffc3a0` bands
     - [ ] Verify tests pass
 - [ ] Task: Build Find Blood directory (`/find-blood`) with multi-criteria filters, consent-gated contact reveal, and match/fulfill workflows (TDD)
