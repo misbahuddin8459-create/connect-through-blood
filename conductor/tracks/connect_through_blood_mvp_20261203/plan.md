@@ -43,7 +43,7 @@
     - [x] Verify tests pass
 - [x] Task: Phase Verification & Checkpoint (Refer to workflow.md)
 
-## Phase 4: Multi-Page User Journeys (All 6 Pages)
+## Phase 4: Multi-Page User Journeys (All 6 Pages) [checkpoint: 8fea366]
 - [x] Task: Build Home page (`/`) with Crimson Pulse parallax hero, live impact metrics, urgent ticker, and Warm Gratitude stories (TDD) [f4e19c6]
     - [x] Write failing tests for live stats rendering, urgent ticker links, and dual donor/recipient CTAs
     - [x] Implement bespoke Home page with layered parallax contours and `#200122 → #6f0000` / `#ffafbd → #ffc3a0` bands
@@ -60,11 +60,11 @@
     - [x] Write failing tests for the interactive 8x8 compatibility matrix and safety charter sections
     - [x] Implement `/compatibility` (Vital Clarity `#43c6ac → #191654` parallax showcase + interactive matrix + recovery timeline) and `/about` (zero-fee comparison + peer safety checklist)
     - [x] Verify tests pass
-- [~] Task: Phase Verification & Checkpoint (Refer to workflow.md)
+- [x] Task: Phase Verification & Checkpoint (Refer to workflow.md)
 
 ## Phase 5: End-to-End Verification, Accessibility & Production Polish
-- [ ] Task: Build and run Playwright E2E test suite across all 6 pages, parallax layers, CRUD flows, and chatbot
-    - [ ] Write E2E specs covering desktop (`1440px`) and mobile (`375px`) viewports, zero console errors, parallax scroll behavior, DB-backed flows, and chatbot interactions
+- [~] Task: Build and run Playwright E2E test suite across all 6 pages, parallax layers, CRUD flows, and chatbot
+    - [~] Write E2E specs covering desktop (`1440px`) and mobile (`375px`) viewports, zero console errors, parallax scroll behavior, DB-backed flows, and chatbot interactions
     - [ ] Run Playwright suite and resolve any layout, contrast, or motion regressions
 - [ ] Task: Final quality gate verification
     - [ ] Run `npm run lint`, `npx tsc --noEmit`, `CI=true npm test` (>80% coverage), and `npm run build`
