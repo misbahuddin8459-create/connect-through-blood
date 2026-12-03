@@ -14,12 +14,12 @@
 - [x] Task: Phase Verification & Checkpoint (Refer to workflow.md)
 
 ## Phase 2: Backend API Routes & Hybrid Help Chatbot Engine
-- [~] Task: Implement Zod validation schemas and `/api/requests` + `/api/requests/[id]` endpoints (TDD)
-    - [~] Write failing integration tests for filtering (`bloodGroup`, `urgency`, `city`, `compatibleFor`), creation validation, and status transitions (`OPEN`, `MATCHED`, `FULFILLED`)
-    - [ ] Implement Zod schemas and `GET`/`POST`/`PATCH` route handlers
-    - [ ] Verify all tests pass
-- [ ] Task: Implement `/api/donors`, `/api/donors/[id]`, and `/api/matches` endpoints (TDD)
-    - [ ] Write failing integration tests for donor listing, registration, availability toggles, and recording donor-to-request matches
+- [x] Task: Implement Zod validation schemas and `/api/requests` + `/api/requests/[id]` endpoints (TDD) [5ae1785]
+    - [x] Write failing integration tests for filtering (`bloodGroup`, `urgency`, `city`, `compatibleFor`), creation validation, and status transitions (`OPEN`, `MATCHED`, `FULFILLED`)
+    - [x] Implement Zod schemas and `GET`/`POST`/`PATCH` route handlers
+    - [x] Verify all tests pass
+- [~] Task: Implement `/api/donors`, `/api/donors/[id]`, and `/api/matches` endpoints (TDD)
+    - [~] Write failing integration tests for donor listing, registration, availability toggles, and recording donor-to-request matches
     - [ ] Implement route handlers with transactional match creation
     - [ ] Verify all tests pass
 - [ ] Task: Implement hybrid help chatbot engine and `/api/chat` endpoint (TDD)
