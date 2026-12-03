@@ -33,12 +33,12 @@
     - [x] Write failing component tests for header active-route links, mobile menu drawer, and zero-fee charter footer
     - [x] Implement `next/font` typography, five semantic CSS gradient tokens, custom SVG brand mark, responsive navbar, and footer
     - [x] Verify tests pass
-- [~] Task: Build GPU-accelerated multi-layer parallax engine (`ParallaxSection`, `ParallaxLayer`) (TDD)
-    - [~] Write failing tests verifying depth transform calculations and `prefers-reduced-motion: reduce` disablement
-    - [ ] Implement `requestAnimationFrame` + IntersectionObserver scroll-linked parallax components
-    - [ ] Verify tests pass
-- [ ] Task: Build persistent Alive-Assist floating help chatbot drawer across all routes (TDD)
-    - [ ] Write failing component tests for launcher toggle, `Esc` close, route-specific quick prompts, deep-links, and `/api/chat` message exchange
+- [x] Task: Build GPU-accelerated multi-layer parallax engine (`ParallaxSection`, `ParallaxLayer`) (TDD) [4021475]
+    - [x] Write failing tests verifying depth transform calculations and `prefers-reduced-motion: reduce` disablement
+    - [x] Implement `requestAnimationFrame` + IntersectionObserver scroll-linked parallax components
+    - [x] Verify tests pass
+- [~] Task: Build persistent Alive-Assist floating help chatbot drawer across all routes (TDD)
+    - [~] Write failing component tests for launcher toggle, `Esc` close, route-specific quick prompts, deep-links, and `/api/chat` message exchange
     - [ ] Implement accessible floating launcher and slide-over chatbot drawer with `#3494e6 → #ec6ead` accents and medical disclaimer
     - [ ] Verify tests pass
 - [ ] Task: Phase Verification & Checkpoint (Refer to workflow.md)
