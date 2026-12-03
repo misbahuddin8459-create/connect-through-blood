@@ -18,12 +18,12 @@
     - [x] Write failing integration tests for filtering (`bloodGroup`, `urgency`, `city`, `compatibleFor`), creation validation, and status transitions (`OPEN`, `MATCHED`, `FULFILLED`)
     - [x] Implement Zod schemas and `GET`/`POST`/`PATCH` route handlers
     - [x] Verify all tests pass
-- [~] Task: Implement `/api/donors`, `/api/donors/[id]`, and `/api/matches` endpoints (TDD)
-    - [~] Write failing integration tests for donor listing, registration, availability toggles, and recording donor-to-request matches
-    - [ ] Implement route handlers with transactional match creation
-    - [ ] Verify all tests pass
-- [ ] Task: Implement hybrid help chatbot engine and `/api/chat` endpoint (TDD)
-    - [ ] Write failing tests for compatibility Q&A, eligibility rules, route-aware navigation suggestions, live urgent-request lookup, and optional LLM fallback handling
+- [x] Task: Implement `/api/donors`, `/api/donors/[id]`, and `/api/matches` endpoints (TDD) [4c0d5b0]
+    - [x] Write failing integration tests for donor listing, registration, availability toggles, and recording donor-to-request matches
+    - [x] Implement route handlers with transactional match creation
+    - [x] Verify all tests pass
+- [~] Task: Implement hybrid help chatbot engine and `/api/chat` endpoint (TDD)
+    - [~] Write failing tests for compatibility Q&A, eligibility rules, route-aware navigation suggestions, live urgent-request lookup, and optional LLM fallback handling
     - [ ] Implement deterministic domain engine, optional `OPENAI_API_KEY` / `GEMINI_API_KEY` adapter, and `/api/chat` handler
     - [ ] Verify all tests pass with >80% coverage
 - [ ] Task: Phase Verification & Checkpoint (Refer to workflow.md)
