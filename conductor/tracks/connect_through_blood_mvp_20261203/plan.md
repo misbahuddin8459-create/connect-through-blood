@@ -1,6 +1,6 @@
 # Implementation Plan — Connect Through Blood (MVP)
 
-## Phase 1: Project Scaffolding, Database & Core Domain Engine
+## Phase 1: Project Scaffolding, Database & Core Domain Engine [checkpoint: be04d92]
 - [x] Task: Initialize Next.js App Router, TypeScript, Tailwind CSS, ESLint, Vitest, and Playwright foundation [08d8b4e]
     - [x] Configure Next.js (App Router, strict TypeScript), Tailwind CSS, and ESLint/Prettier rules aligned with `conductor/code_styleguides/`
     - [x] Configure Vitest + React Testing Library (`npm test`) and Playwright test harness
@@ -11,11 +11,11 @@
     - [x] Write failing unit tests covering all 64 donor-recipient compatibility pairs and 90-day donation cooldown rules
     - [x] Implement compatibility lookup, universal donor/recipient helpers, and eligibility calculator in `src/lib/blood.ts`
     - [x] Verify unit tests pass with >80% coverage
-- [~] Task: Phase Verification & Checkpoint (Refer to workflow.md)
+- [x] Task: Phase Verification & Checkpoint (Refer to workflow.md)
 
 ## Phase 2: Backend API Routes & Hybrid Help Chatbot Engine
-- [ ] Task: Implement Zod validation schemas and `/api/requests` + `/api/requests/[id]` endpoints (TDD)
-    - [ ] Write failing integration tests for filtering (`bloodGroup`, `urgency`, `city`, `compatibleFor`), creation validation, and status transitions (`OPEN`, `MATCHED`, `FULFILLED`)
+- [~] Task: Implement Zod validation schemas and `/api/requests` + `/api/requests/[id]` endpoints (TDD)
+    - [~] Write failing integration tests for filtering (`bloodGroup`, `urgency`, `city`, `compatibleFor`), creation validation, and status transitions (`OPEN`, `MATCHED`, `FULFILLED`)
     - [ ] Implement Zod schemas and `GET`/`POST`/`PATCH` route handlers
     - [ ] Verify all tests pass
 - [ ] Task: Implement `/api/donors`, `/api/donors/[id]`, and `/api/matches` endpoints (TDD)
