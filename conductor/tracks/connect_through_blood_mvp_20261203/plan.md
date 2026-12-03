@@ -52,12 +52,12 @@
     - [x] Write failing tests for filtering, consent-gated contact reveal, responding as donor, and marking requests fulfilled
     - [x] Implement `/find-blood` with Trust Bridge (`#4568dc → #b06ab3`) parallax header and tabbed Requests/Donors views
     - [x] Verify tests pass
-- [~] Task: Build Become a Donor (`/become-donor`) and Post Urgent Request (`/post-request`) pages (TDD)
-    - [~] Write failing tests for interactive eligibility check, donor registration submission, request validation, and live compatible-donor preview
-    - [ ] Implement both pages with layered parallax sections and real SQLite persistence
-    - [ ] Verify tests pass
-- [ ] Task: Build Compatibility Hub (`/compatibility`) and About & Safety Charter (`/about`) pages (TDD)
-    - [ ] Write failing tests for the interactive 8x8 compatibility matrix and safety charter sections
+- [x] Task: Build Become a Donor (`/become-donor`) and Post Urgent Request (`/post-request`) pages (TDD) [949ccfe]
+    - [x] Write failing tests for interactive eligibility check, donor registration submission, request validation, and live compatible-donor preview
+    - [x] Implement both pages with layered parallax sections and real SQLite persistence
+    - [x] Verify tests pass
+- [~] Task: Build Compatibility Hub (`/compatibility`) and About & Safety Charter (`/about`) pages (TDD)
+    - [~] Write failing tests for the interactive 8x8 compatibility matrix and safety charter sections
     - [ ] Implement `/compatibility` (Vital Clarity `#43c6ac → #191654` parallax showcase + interactive matrix + recovery timeline) and `/about` (zero-fee comparison + peer safety checklist)
     - [ ] Verify tests pass
 - [ ] Task: Phase Verification & Checkpoint (Refer to workflow.md)
