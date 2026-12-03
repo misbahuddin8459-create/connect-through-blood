@@ -1,14 +1,10 @@
 {
-  "scripts": {
-  "build": "prisma generate && next build",
-  ...
-  }
   "name": "connect-through-blood",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "prisma generate && next build",
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
