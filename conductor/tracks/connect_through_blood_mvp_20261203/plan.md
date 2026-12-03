@@ -7,11 +7,11 @@
 - [x] Task: Configure SQLite database schema with Prisma and idempotent seed script [8b9a235]
     - [x] Define `BloodRequest`, `Donor`, and `MatchResponse` models and enums in `prisma/schema.prisma`
     - [x] Create and run initial database migration and build `prisma/seed.ts` with realistic urgent requests and voluntary donors
-- [~] Task: Build ABO/Rh blood compatibility and donor eligibility domain module (TDD)
-    - [~] Write failing unit tests covering all 64 donor-recipient compatibility pairs and 90-day donation cooldown rules
-    - [ ] Implement compatibility lookup, universal donor/recipient helpers, and eligibility calculator in `src/lib/blood.ts`
-    - [ ] Verify unit tests pass with >80% coverage
-- [ ] Task: Phase Verification & Checkpoint (Refer to workflow.md)
+- [x] Task: Build ABO/Rh blood compatibility and donor eligibility domain module (TDD) [be04d92]
+    - [x] Write failing unit tests covering all 64 donor-recipient compatibility pairs and 90-day donation cooldown rules
+    - [x] Implement compatibility lookup, universal donor/recipient helpers, and eligibility calculator in `src/lib/blood.ts`
+    - [x] Verify unit tests pass with >80% coverage
+- [~] Task: Phase Verification & Checkpoint (Refer to workflow.md)
 
 ## Phase 2: Backend API Routes & Hybrid Help Chatbot Engine
 - [ ] Task: Implement Zod validation schemas and `/api/requests` + `/api/requests/[id]` endpoints (TDD)
