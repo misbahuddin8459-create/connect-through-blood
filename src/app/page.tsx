@@ -1,10 +1,37 @@
-export default function HomePage() {
+import {HomeShowcase} from '@/components/HomeShowcase';
+import {prisma} from '@/lib/prisma';
+
+export const dynamic = 'force-dynamic';
+
+export default async function HomePage() {
+  const [openRequests, availableDonors, confirmedMatches, urgentRequests] =
+    await Promise.all([
+      prisma.bloodRequest.count({where: {status: {in: ['OPEN', 'MATCHED']}}}),
+      prisma.donor.count({where: {available: true}}),
+      prisma.matchResponse.count(),
+      prisma.bloodRequest.findMany({
+        where: {status: {in: ['OPEN', 'MATCHED']}},
+        select: {
+          id: true,
+          bloodGroup: true,
+          city: true,
+          hospitalName: true,
+          urgency: true,
+          unitsNeeded: true,
+        },
+        orderBy: [{urgency: 'asc'}, {createdAt: 'desc'}],
+        take: 4,
+      }),
+    ]);
+
   return (
-    <main className="min-h-screen bg-gradient-crimson px-6 py-24 text-white">
-      <div className="mx-auto max-w-4xl">
-        <h1 className="font-display text-4xl font-bold">Connect Through Blood</h1>
-        <p className="mt-4 text-white/80">Scaffolding initialized.</p>
-      </div>
-    </main>
+    <HomeShowcase
+      stats={{
+        openRequests,
+        availableDonors,
+        confirmedMatches,
+        urgentRequests,
+      }}
+    />
   );
 }
