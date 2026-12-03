@@ -102,4 +102,21 @@ describe('/api/donors route handlers', () => {
     expect(res.status).toBe(200);
     expect(body.donor.available).toBe(false);
   });
+
+  it('returns 400 on invalid donor registration and 404 on missing donor patch', async () => {
+    const badPost = new NextRequest('http://localhost/api/donors', {
+      method: 'POST',
+      body: JSON.stringify({fullName: ''}),
+    });
+    expect((await POST(badPost)).status).toBe(400);
+
+    mockPrisma.donor.findUnique.mockResolvedValue(null);
+    const missingPatch = new NextRequest('http://localhost/api/donors/missing', {
+      method: 'PATCH',
+      body: JSON.stringify({available: true}),
+    });
+    expect(
+      (await PATCH(missingPatch, {params: Promise.resolve({id: 'missing'})})).status,
+    ).toBe(404);
+  });
 });
