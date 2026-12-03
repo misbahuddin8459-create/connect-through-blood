@@ -1,0 +1,71 @@
+# Implementation Plan — Connect Through Blood (MVP)
+
+## Phase 1: Project Scaffolding, Database & Core Domain Engine
+- [ ] Task: Initialize Next.js App Router, TypeScript, Tailwind CSS, ESLint, Vitest, and Playwright foundation
+    - [ ] Configure Next.js (App Router, strict TypeScript), Tailwind CSS, and ESLint/Prettier rules aligned with `conductor/code_styleguides/`
+    - [ ] Configure Vitest + React Testing Library (`npm test`) and Playwright test harness
+- [ ] Task: Configure SQLite database schema with Prisma and idempotent seed script
+    - [ ] Define `BloodRequest`, `Donor`, and `MatchResponse` models and enums in `prisma/schema.prisma`
+    - [ ] Create and run initial database migration and build `prisma/seed.ts` with realistic urgent requests and voluntary donors
+- [ ] Task: Build ABO/Rh blood compatibility and donor eligibility domain module (TDD)
+    - [ ] Write failing unit tests covering all 64 donor-recipient compatibility pairs and 90-day donation cooldown rules
+    - [ ] Implement compatibility lookup, universal donor/recipient helpers, and eligibility calculator in `src/lib/blood.ts`
+    - [ ] Verify unit tests pass with >80% coverage
+- [ ] Task: Phase Verification & Checkpoint (Refer to workflow.md)
+
+## Phase 2: Backend API Routes & Hybrid Help Chatbot Engine
+- [ ] Task: Implement Zod validation schemas and `/api/requests` + `/api/requests/[id]` endpoints (TDD)
+    - [ ] Write failing integration tests for filtering (`bloodGroup`, `urgency`, `city`, `compatibleFor`), creation validation, and status transitions (`OPEN`, `MATCHED`, `FULFILLED`)
+    - [ ] Implement Zod schemas and `GET`/`POST`/`PATCH` route handlers
+    - [ ] Verify all tests pass
+- [ ] Task: Implement `/api/donors`, `/api/donors/[id]`, and `/api/matches` endpoints (TDD)
+    - [ ] Write failing integration tests for donor listing, registration, availability toggles, and recording donor-to-request matches
+    - [ ] Implement route handlers with transactional match creation
+    - [ ] Verify all tests pass
+- [ ] Task: Implement hybrid help chatbot engine and `/api/chat` endpoint (TDD)
+    - [ ] Write failing tests for compatibility Q&A, eligibility rules, route-aware navigation suggestions, live urgent-request lookup, and optional LLM fallback handling
+    - [ ] Implement deterministic domain engine, optional `OPENAI_API_KEY` / `GEMINI_API_KEY` adapter, and `/api/chat` handler
+    - [ ] Verify all tests pass with >80% coverage
+- [ ] Task: Phase Verification & Checkpoint (Refer to workflow.md)
+
+## Phase 3: Bespoke Design System, Parallax Engine & Global Chatbot UI
+- [ ] Task: Configure editorial typography, five-gradient CSS token system, and shared multi-page shell (TDD)
+    - [ ] Write failing component tests for header active-route links, mobile menu drawer, and zero-fee charter footer
+    - [ ] Implement `next/font` typography, five semantic CSS gradient tokens, custom SVG brand mark, responsive navbar, and footer
+    - [ ] Verify tests pass
+- [ ] Task: Build GPU-accelerated multi-layer parallax engine (`ParallaxSection`, `ParallaxLayer`) (TDD)
+    - [ ] Write failing tests verifying depth transform calculations and `prefers-reduced-motion: reduce` disablement
+    - [ ] Implement `requestAnimationFrame` + IntersectionObserver scroll-linked parallax components
+    - [ ] Verify tests pass
+- [ ] Task: Build persistent Alive-Assist floating help chatbot drawer across all routes (TDD)
+    - [ ] Write failing component tests for launcher toggle, `Esc` close, route-specific quick prompts, deep-links, and `/api/chat` message exchange
+    - [ ] Implement accessible floating launcher and slide-over chatbot drawer with `#3494e6 → #ec6ead` accents and medical disclaimer
+    - [ ] Verify tests pass
+- [ ] Task: Phase Verification & Checkpoint (Refer to workflow.md)
+
+## Phase 4: Multi-Page User Journeys (All 6 Pages)
+- [ ] Task: Build Home page (`/`) with Crimson Pulse parallax hero, live impact metrics, urgent ticker, and Warm Gratitude stories (TDD)
+    - [ ] Write failing tests for live stats rendering, urgent ticker links, and dual donor/recipient CTAs
+    - [ ] Implement bespoke Home page with layered parallax contours and `#200122 → #6f0000` / `#ffafbd → #ffc3a0` bands
+    - [ ] Verify tests pass
+- [ ] Task: Build Find Blood directory (`/find-blood`) with multi-criteria filters, consent-gated contact reveal, and match/fulfill workflows (TDD)
+    - [ ] Write failing tests for filtering, consent-gated contact reveal, responding as donor, and marking requests fulfilled
+    - [ ] Implement `/find-blood` with Trust Bridge (`#4568dc → #b06ab3`) parallax header and tabbed Requests/Donors views
+    - [ ] Verify tests pass
+- [ ] Task: Build Become a Donor (`/become-donor`) and Post Urgent Request (`/post-request`) pages (TDD)
+    - [ ] Write failing tests for interactive eligibility check, donor registration submission, request validation, and live compatible-donor preview
+    - [ ] Implement both pages with layered parallax sections and real SQLite persistence
+    - [ ] Verify tests pass
+- [ ] Task: Build Compatibility Hub (`/compatibility`) and About & Safety Charter (`/about`) pages (TDD)
+    - [ ] Write failing tests for the interactive 8x8 compatibility matrix and safety charter sections
+    - [ ] Implement `/compatibility` (Vital Clarity `#43c6ac → #191654` parallax showcase + interactive matrix + recovery timeline) and `/about` (zero-fee comparison + peer safety checklist)
+    - [ ] Verify tests pass
+- [ ] Task: Phase Verification & Checkpoint (Refer to workflow.md)
+
+## Phase 5: End-to-End Verification, Accessibility & Production Polish
+- [ ] Task: Build and run Playwright E2E test suite across all 6 pages, parallax layers, CRUD flows, and chatbot
+    - [ ] Write E2E specs covering desktop (`1440px`) and mobile (`375px`) viewports, zero console errors, parallax scroll behavior, DB-backed flows, and chatbot interactions
+    - [ ] Run Playwright suite and resolve any layout, contrast, or motion regressions
+- [ ] Task: Final quality gate verification
+    - [ ] Run `npm run lint`, `npx tsc --noEmit`, `CI=true npm test` (>80% coverage), and `npm run build`
+- [ ] Task: Phase Verification & Checkpoint (Refer to workflow.md)
