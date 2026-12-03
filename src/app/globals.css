@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gradient-crimson: linear-gradient(135deg, #200122 0%, #6f0000 100%);
+  --gradient-bridge: linear-gradient(135deg, #4568dc 0%, #b06ab3 100%);
+  --gradient-vital: linear-gradient(135deg, #43c6ac 0%, #191654 100%);
+  --gradient-gratitude: linear-gradient(135deg, #ffafbd 0%, #ffc3a0 100%);
+  --gradient-assist: linear-gradient(135deg, #3494e6 0%, #ec6ead 100%);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0b0812;
+  color: #f8f5fc;
+  overflow-x: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

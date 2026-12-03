@@ -1,0 +1,30 @@
+import type {Metadata} from 'next';
+import {Plus_Jakarta_Sans, Syne} from 'next/font/google';
+import type {ReactNode} from 'react';
+import './globals.css';
+
+const displayFont = Syne({
+  subsets: ['latin'],
+  weight: ['600', '700', '800'],
+  variable: '--font-display',
+});
+
+const sansFont = Plus_Jakarta_Sans({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-sans',
+});
+
+export const metadata: Metadata = {
+  title: 'Connect Through Blood — Direct Voluntary Blood Donation',
+  description:
+    'Connect directly with voluntary blood donors to eliminate commercial blood bank fees and purchase costs.',
+};
+
+export default function RootLayout({children}: {children: ReactNode}) {
+  return (
+    <html lang="en" className={`${displayFont.variable} ${sansFont.variable}`}>
+      <body className="font-sans antialiased">{children}</body>
+    </html>
+  );
+}
